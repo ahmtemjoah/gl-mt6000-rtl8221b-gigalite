@@ -1,0 +1,2 @@
+# Keep LF line endings for kernel sources and shell scripts on all platforms.
+* text=auto eol=lf

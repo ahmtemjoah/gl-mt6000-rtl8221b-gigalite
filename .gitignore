@@ -1,0 +1,14 @@
+# Build outputs: distribute via GitHub Releases instead of committing binaries.
+dist/*
+!dist/.gitkeep
+
+# One-off diagnostic/verification scripts from development sessions.
+scripts/*
+!scripts/setup_sdk.sh
+!scripts/build_kmod_sdk.sh
+
+# Editor / OS noise
+*.swp
+*.tmp
+Thumbs.db
+.DS_Store
